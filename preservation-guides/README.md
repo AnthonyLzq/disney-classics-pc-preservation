@@ -5,7 +5,7 @@ playable on modern Windows (ROG Ally X handheld, 1920x1080 @ 120 Hz, Windows 11
 26H2). The installers and the full CD image live in the
 [Disney Classics PC Preservation Pack](https://archive.org/details/disney-classics-pc-preservation-pack)
 on Archive.org; the portfolio version of this same documentation set lives at
-the site's [Video Game Preservation](https://anthonylzq.com/preservation)
+the site's [Video Game Preservation](https://anthonylzq.dev/preservation)
 section.
 
 ## Guides

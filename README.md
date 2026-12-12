@@ -3,7 +3,11 @@
 Compatibility-engineering documentation for two Disney/Eurocom classics —
 **Hercules Action Game** (1997) and **Tarzan Action Game** (1999) — verified
 playable on modern Windows (ROG Ally X handheld, 1920x1080 @ 120 Hz, Windows 11
-26H2). The installers and the full CD image live in the
+26H2).
+
+**Download:** [Archive.org item](https://archive.org/details/disney-classics-pc-preservation-pack) (installers + full CD image, with this same documentation set inside).
+
+The installers and the full CD image live in the
 [Disney Classics PC Preservation Pack](https://archive.org/details/disney-classics-pc-preservation-pack)
 on Archive.org, together with this same documentation set.
 
