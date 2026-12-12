@@ -57,5 +57,15 @@ all.
 
 All rights to the games remain with their respective holders (Disney Interactive,
 Eurocom); this repository documents compatibility engineering for copies their
-owners already have. Guides, configs and packaging are licensed CC-BY-SA-4.0 —
-third-party content stays the property of its authors.
+owners already have.
+
+## License
+
+The documentation of this repository (guides, README, checksums and
+configuration presets) is under **CC-BY-SA-4.0** (full text in `LICENSE`):
+share and adapt freely with attribution and the same license.
+
+Third-party content distributed through the Archive.org item (the GOG installer
+and the full CD image of the games) remains the property of its respective
+authors (Disney Interactive, Eurocom), is redistributed with credit for
+preservation purposes, and is not covered by this license.
