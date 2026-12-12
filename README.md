@@ -18,6 +18,18 @@ on Archive.org, together with this same documentation set.
 - `CHECKSUMS.txt` — SHA-256 of the two distributed pack files, using their
   original distribution filenames.
 
+## Distributed files (verified on Archive.org)
+
+| File | Size | SHA-256 (see `CHECKSUMS.txt`) | Direct download |
+|---|---|---|---|
+| Hercules (1997) GOG setup | 380,587,496 B | md5 `e900c7da6952006fbac6ba3fcc45e8e0` | [01_...GOG-Setup.exe](https://archive.org/download/disney-classics-pc-preservation-pack/01_Disneys-Hercules-Action-Game_Win_EN_GOG-Setup.exe) |
+| Tarzan (1999) full CD image ZIP | 692,709,200 B | md5 `72ef740d6212c75f4cc2ca1edc136607` | [02_...ISO-Version.zip](https://archive.org/download/disney-classics-pc-preservation-pack/02_Disneys-Tarzan-Action-Game_Win_EN_ISO-Version.zip) |
+
+Both files were uploaded from checksum-verified sources (the Hercules md5 is
+identical to its source Archive.org item; the Tarzan BIN inside matches the
+verified live installation copy, SHA-256
+`F71715F77C201B212943C5E0CD7A19FA54EB6D111155EBAEF7DC1F260010F220`).
+
 ## The two games
 
 | Game | Engine | Approach |
