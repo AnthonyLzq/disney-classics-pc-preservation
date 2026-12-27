@@ -24,9 +24,6 @@ layouts are shared with the Steam community through the game's
 (non-Steam games have no Workshop page), and the direct-import `.vdf` files
 ship in `steam-layouts/`.
 
-The shared Hercules layout is older than the `.vdf` file in this repository;
-use the file for the current bindings.
-
 | Game | Screenshot | Import file |
 |---|---|---|
 | Hercules | [layouts/hercules.png](layouts/hercules.png) | [steam-layouts/hercules - xbox rog ally x_0.vdf](steam-layouts/hercules%20-%20xbox%20rog%20ally%20x_0.vdf) |

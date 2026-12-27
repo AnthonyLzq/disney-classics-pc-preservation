@@ -52,8 +52,11 @@ the rest of the collection: in Steam, open the game's **Controller Settings →
 Load new Layout → Community Layouts** (non-Steam games have no Workshop page,
 so that client-side browser is where these layouts are discoverable).
 
-**Note:** the shared layout is older than the table below (its left stick sends
-`WASD`). Use the `.vdf` file for the current bindings.
+Pick **"Hércules - Xbox Rog Ally X v2"** (Layout ID `3864727467`, by xdxdxd), or
+open it directly:
+[steam://controllerconfig/3194736918/3864727467](steam://controllerconfig/3194736918/3864727467).
+The first version (`3854660225`, without "v2") is outdated: its left stick sends
+`WASD`. Steam cannot update a shared layout, so each revision is a new one.
 
 ![Steam Input layout for Disney's Hercules](/layouts/hercules.png)
 
@@ -68,7 +71,6 @@ Keyboard and mouse outputs only (the game is blind to gamepad devices):
 | LB | Keyboard S | Weapon |
 | RB | Mouse wheel up | Not a game key |
 | Left stick + D-pad | Arrow Keys | Move / menus |
-| Left stick click | Keyboard F3 | Restart level |
 | Right stick | Mouse (click: left button) | Pointer |
 | RT | Keyboard Enter | Confirm / start |
 | LT | Keyboard Escape | Back / skip |
