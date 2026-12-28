@@ -58,6 +58,8 @@ open it directly:
 The first version (`3854660225`, without "v2") is outdated: its left stick sends
 `WASD`. Steam cannot update a shared layout, so each revision is a new one.
 
+> **External controller (PS3):** layouts are saved per controller, so select this one for the PS3 pad as well. Setup and button names: [Playing with a PS3 controller](https://www.anthonylzq.dev/preservation/external-controller-ps3/).
+
 ![Steam Input layout for Disney's Hercules](/layouts/hercules.png)
 
 Keyboard and mouse outputs only (the game is blind to gamepad devices):

@@ -147,6 +147,8 @@ The complete layout is shared with the Steam community through the game's
 **Controller Settings → Load new Layout → Community Layouts** browser
 (non-Steam games have no Workshop page).
 
+> **External controller (PS3):** layouts are saved per controller, so select this one for the PS3 pad as well. Setup and button names: [Playing with a PS3 controller](https://www.anthonylzq.dev/preservation/external-controller-ps3/).
+
 ![Steam Input layout for Disney's Tarzan](/layouts/tarzan.png)
 
 The layout sends the game's default keyboard bindings; the right stick is the mouse.
